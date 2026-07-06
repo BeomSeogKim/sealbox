@@ -1,0 +1,4 @@
+/sealbox
+/dist/
+*.test
+.DS_Store
