@@ -46,7 +46,7 @@ sequence gaps prove whether anything is truly lost.
 ## Install
 
 ```
-git clone https://github.com/YOURNAME/sealbox && cd sealbox
+git clone https://github.com/BeomSeogKim/sealbox && cd sealbox
 go build -o /usr/local/bin/sealbox .
 ```
 
